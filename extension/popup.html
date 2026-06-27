@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Job Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>AI Job Assistant</h1>
+    <p class="subtitle">Analiza dopasowania oferty do Twojego profilu</p>
+  </header>
+
+  <main>
+    <button id="analyzeBtn" type="button">Analizuj ofertę</button>
+    <p id="status" class="status hidden"></p>
+
+    <section id="jobPreview" class="hidden">
+      <h2>Oferta</h2>
+      <p id="jobTitle" class="job-title"></p>
+      <p id="jobCompany" class="job-meta"></p>
+    </section>
+
+    <section id="results" class="hidden">
+      <div class="score-box">
+        <span id="matchScore" class="score-value">0</span>
+        <span class="score-label">dopasowanie</span>
+      </div>
+
+      <p id="decision" class="decision"></p>
+      <p id="justification" class="justification"></p>
+
+      <div class="result-block">
+        <h3>Mocne strony</h3>
+        <ul id="strengths"></ul>
+      </div>
+
+      <div class="result-block">
+        <h3>Brakujące umiejętności</h3>
+        <ul id="missingSkills"></ul>
+      </div>
+
+      <div class="result-block">
+        <h3>Sugestie do CV</h3>
+        <ul id="cvSuggestions"></ul>
+      </div>
+
+      <div class="result-block">
+        <h3>Wiadomość do rekrutera</h3>
+        <p id="recruiterMessage" class="text-block"></p>
+      </div>
+
+      <div class="result-block">
+        <h3>List motywacyjny</h3>
+        <p id="coverLetter" class="text-block"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
